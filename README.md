@@ -2,7 +2,7 @@
 
 Fully reproducible Python analysis pipeline and harmonised public-database input files accompanying:
 
-> Li X, Zhao W, Wang L, Jiang C, Wang D, Yuan L. **Impact of achieving WHO salt reduction targets on iodine adequacy and implications for salt iodisation policies in 185 countries and territories: global modelling study.**
+> Li X, Zhao W, Wang L, Jiang C, Pan H, Wang D. **Impact of achieving WHO salt reduction targets on iodine adequacy and implications for salt iodisation policies in 185 countries and territories: global modelling study.**
 
 ## Repository Structure
 
