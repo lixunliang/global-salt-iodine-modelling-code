@@ -1,0 +1,12 @@
+Sensitivity_Analysis,S0_Adult_Inad_%,S0_Preg_Inad_%,S2_Adult_Inad_%,S2_Preg_Inad_%,S6_Adult_Inad_%,S6_Preg_Inad_%,S6_Adult_Excess_%
+"Primary base case (Ret 75%/80%, CV=0.40, UL=600, EAR_preg=160)",5.7,20.9,10.0,32.7,2.0,14.5,2.41
+SA1: Lower iodine retention (HH 65% / Ind 70%),6.8,24.3,11.6,36.0,2.7,18.0,1.86
+SA2: Higher iodine retention (HH 85% / Ind 90%),4.8,18.0,8.7,29.6,1.5,11.7,3.14
+SA3: Narrower intake distribution (CV = 0.30),3.1,16.1,5.9,28.7,0.3,7.7,1.15
+SA4: Wider intake distribution (CV = 0.45),7.4,23.4,12.4,34.6,3.5,17.8,3.24
+SA5: Lower non-salt background iodine (−20%),8.3,26.6,14.8,41.2,3.1,19.9,1.02
+SA6: Higher non-salt background iodine (+20%),4.0,16.6,7.0,26.2,1.4,10.9,4.58
+"SA7: NAM/IOM adult upper limit (UL = 1,100 µg/day)",5.7,20.9,10.0,32.7,2.0,14.5,0.02
+SA8: Proportion below EFSA pregnant AI (200 µg/day),5.7,33.4,10.0,47.2,2.0,27.4,2.41
+"SA9: Conservative EFSA child UL (300 µg/day ≤15%, Zones 2–4)",5.7,20.9,10.0,32.7,2.4,15.9,2.11
+SA10: Complete-case excluding 16 K_ppm-imputed countries (n=169),5.6,20.5,10.0,32.5,2.0,14.5,2.42

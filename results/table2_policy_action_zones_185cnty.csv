@@ -1,0 +1,5 @@
+Policy_Action_Zone,Countries_N,Pop_2024_M,Global_Pop_Share_Pct,Current_K_Med_ppm,S6_Opt_K_Med_ppm,S2_Preg_Inad_Pct,S6_Preg_Inad_Pct,Preg_Prevented_M
+Zone 1: Maintain & Monitor,77,3529.6,43.6,40.0,40.0,11.6,11.6,0.0
+Zone 2: Scale Up Household Coverage & Compliance,16,698.7,8.6,36.2,60.0,52.7,16.6,4.24
+Zone 3: Increase Statutory Iodisation Concentration,40,2316.5,28.6,31.5,60.0,44.6,17.7,5.79
+Zone 4: Expand Mandatory Legislation (Processed Salt & LSSS),52,1553.5,19.2,26.0,60.0,67.2,17.5,7.86

@@ -1,0 +1,8 @@
+Contrast,Point_Est,Median,UI_2.5,UI_97.5
+S2 (WHO <5 g/d) minus S0 (Baseline): Added Inadequate Pregnant Women (M),11.64,11.64,9.44,13.74
+S3 (HH-First) minus S4 (Industrial-First): Protected Adults (M),94.3,97.1,58.7,140.8
+S3 (HH-First) minus S4 (Industrial-First): Protected Pregnant Women (M),2.9,2.85,1.4,4.28
+"S5a (HH-Only LSSS, 50% cap) minus S0: Added Inadequate Pregnant Women (M)",9.13,9.0,7.67,10.76
+"S5b (Upper-Bound Full LSSS, 50% cap) minus S0: Added Inadequate Pregnant Women (M)",10.66,10.54,9.19,12.46
+S2 (<5 g/d unadjusted) minus S6 (<5 g/d + Optimised): Fewer Inadequate Pregnant Women (M),17.89,17.88,16.2,20.0
+S2 (<5 g/d unadjusted) minus S6 (<5 g/d + Optimised): Fewer Inadequate Adults (M),439.3,459.0,348.8,581.7

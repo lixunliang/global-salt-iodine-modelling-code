@@ -1,0 +1,6 @@
+SA12_Specification,Adults_Protected_S4_vs_S3_M,Pregnant_Protected_S4_vs_S3_M
+Primary model (GFDx legislation-stratified C_ind),94.3,2.9
+Uniform C_ind = 50% of household coverage (0.50 x C_hh),100.8,3.98
+Uniform C_ind = 80% of household coverage (0.80 x C_hh),26.4,1.16
+Equal effective iodine delivery per gram (C_ind x R_ind = C_hh x R_hh),-0.0,0.0
+"Equal coverage (C_ind = C_hh, R_ind 80% vs R_hh 75%)",-10.7,-0.5

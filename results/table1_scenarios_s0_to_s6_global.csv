@@ -1,0 +1,10 @@
+Scenario,Adult_Mean_ug_d,Adult_Inad_Pct,Adult_Inad_M,Adult_Excess_600_Pct,Pregnant_Inad_Pct,Pregnant_Inad_M
+S0_Baseline,272.2,5.7,309.0,3.08,20.9,20.51
+S1_Proportional_Minus30pct,233.5,9.2,502.6,1.63,30.9,30.36
+S2_WHO_5g_Target,226.0,10.0,547.3,1.89,32.7,32.14
+S3_Household_First_Minus30pct,229.9,10.2,556.0,1.58,32.2,31.69
+S4_Industrial_First_Minus30pct,237.7,8.5,461.7,1.72,29.3,28.79
+S5a_LSSS_HH_50pct,232.8,8.3,453.2,1.55,30.1,29.64
+S5b_LSSS_Full_50pct,226.6,9.1,496.9,1.35,31.7,31.17
+S5c_LSSS_Parity_100pct,272.2,5.7,309.0,3.08,20.9,20.51
+S6_WHO5g_Plus_OptimisedIodisation,284.6,2.0,108.0,2.41,14.5,14.25

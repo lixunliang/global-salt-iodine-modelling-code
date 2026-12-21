@@ -1,43 +1,28 @@
-# Global Salt Reduction, Lower-Sodium Salt Substitutes, and Iodine Adequacy Modelling
+# Global Salt Reduction and Salt Iodisation Policy Modelling (185 Countries)
 
-Analysis and figure generation code for:
+Fully reproducible Python analysis pipeline and harmonised public-database input files accompanying:
 
-**Impact of achieving WHO salt reduction targets on iodine adequacy and implications for salt iodisation policies in 185 countries and territories: global modelling study**
+> Li X, Zhao W, Wang L, Jiang C, Wang D, Yuan L. **Impact of achieving WHO salt reduction targets on iodine adequacy and implications for salt iodisation policies in 185 countries and territories: global modelling study.**
 
 ## Repository Structure
 
-```
-.
-├── scripts/
-│   ├── 01_counterfactual_scenarios.py      # Counterfactual policy modelling (S0–S6) across 185 countries
-│   ├── 02_uncertainty_and_sensitivity.py   # 1,000-draw Monte Carlo 95% UIs and sensitivity analyses (SA1–SA9)
-│   ├── 03_generate_figures.py              # Main figures (Figures 1–5)
-│   └── 04_external_validation.py           # Out-of-sample pregnant validation (Figure 6) and calibration check (Fig S1)
-├── requirements.txt
-├── LICENSE
-└── README.md
-```
+- `data/` — All 6 harmonised country-level public-database input files required to reproduce every estimate from scratch:
+  - `master_185cnty_merged_dataset.csv` (GDD 2018 sodium/iodine, UNICEF household coverage, GFDx summary, UN WPP 2024 births)
+  - `un_wpp2024_adult20p_2024.csv` (UN WPP 2024 country-specific adult ≥20y population shares)
+  - `un_wpp2024_countries_2018_2025.csv` (UN WPP 2024 ISO3/location reference table)
+  - `gfdx_salt_iodine_compound_20240722.csv` (GFDx 2024 statutory standards & processed-food legislation scope)
+  - `global_salt_source_shares.csv` (Bhat et al. 2020 discretionary salt source shares)
+  - `ign_who_uic_2009_2024.csv` (Andersson et al. 2026 national UIC surveys for adults, SAC, and pregnant women)
+- `scripts/01_counterfactual_scenarios.py` — Counterfactual scenarios S0–S6, Policy Action Zones 1–4.
+- `scripts/02_uncertainty_and_sensitivity.py` — 1,000-draw Monte Carlo 95% UIs, SA1–SA12 (including industrial coverage sensitivity SA12), and calibration-source stratification.
+- `scripts/03_external_validation.py` — Out-of-sample pregnant UIC validation (n=61), calibration slope/intercept, <150 µg/L confusion matrix, 1.8 L/day urine volume sensitivity, and naive adult UIC benchmark.
+- `scripts/04_generate_figures.py` — 600 dpi publication figures (Main Figs 1–5 and Supplementary Figs S2–S3).
 
-## Requirements
-
-- Python 3.9+
-- Dependencies listed in `requirements.txt` (`numpy`, `pandas`, `scipy`, `matplotlib`)
-
-```bash
-pip install -r requirements.txt
-```
-
-## Usage
-
-Place the publicly available harmonised input datasets (Global Dietary Database 2018, Global Fortification Data Exchange 2024, UNICEF Global Databases 2024, WHO/IGN Global Scorecard 2026, UN World Population Prospects 2024, and Bhat et al. 2020 salt-source shares) in `./data` (or configure paths via `DATA_DIR`, `INPUT_DIR`, `RESULTS_DIR`, and `FIGURES_DIR` environment variables), then run:
+## Quick Reproduction
 
 ```bash
 python3 scripts/01_counterfactual_scenarios.py
 python3 scripts/02_uncertainty_and_sensitivity.py
-python3 scripts/03_generate_figures.py
-python3 scripts/04_external_validation.py
+python3 scripts/03_external_validation.py
+python3 scripts/04_generate_figures.py
 ```
-
-## License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
